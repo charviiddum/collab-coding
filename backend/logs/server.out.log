@@ -1,0 +1,4 @@
+◇ injected env (9) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+Server running on port 5000
+PostgreSQL connected
