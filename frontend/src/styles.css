@@ -1,0 +1,166 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* BODY */
+body {
+  background: #f5f7fb;
+  color: #333;
+}
+
+/* CENTER CONTAINER (LOGIN/REGISTER) */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* CARD */
+.card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* INPUT */
+.input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  transition: 0.2s;
+}
+
+.input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* BUTTON */
+.button {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.button:hover {
+  background: #0056b3;
+}
+
+/* DASHBOARD */
+.dashboard {
+  padding: 30px;
+}
+
+.dashboard h2 {
+  margin-bottom: 20px;
+}
+
+/* CREATE ROOM */
+.create-room {
+  margin-bottom: 30px;
+  display: flex;
+  gap: 10px;
+}
+
+/* ROOM GRID */
+.room-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* ROOM CARD */
+.room-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 220px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: 0.2s;
+}
+
+.room-card:hover {
+  transform: translateY(-5px);
+}
+
+.room-card h4 {
+  margin-bottom: 10px;
+}
+
+/* SMALL BUTTON */
+.small-button {
+  padding: 8px;
+  margin-top: 8px;
+  width: 100%;
+  background: #28a745;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.small-button:hover {
+  background: #1e7e34;
+}
+
+/* COPY BUTTON */
+.copy-button {
+  background: #6c757d;
+}
+
+.copy-button:hover {
+  background: #5a6268;
+}
+
+/* EDITOR PAGE */
+.editor-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.editor-header {
+  padding: 10px 20px;
+  background: #1e1e2f;
+  color: white;
+}
+
+/* NOTIFICATIONS */
+.notification-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+}
+
+.notification {
+  background: #333;
+  color: white;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  animation: fadeIn 0.3s ease;
+}
+
+/* ANIMATION */
+@keyframes blink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
