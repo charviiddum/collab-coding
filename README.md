@@ -25,3 +25,18 @@ A real-time collaborative code editor that allows multiple users to work in shar
 - Authentication: JWT-based authentication with refresh token support.
 
 - Console Output: View execution results and errors.
+
+## Tech Stack
+
+| Component | Technology |
+|---|---|
+| Frontend | React.js |
+| Code Editor | CodeMirror |
+| Styling | CSS, Tailwind CSS |
+| Backend | Node.js, Express.js |
+| Database | PostgreSQL |
+| Real-time Communication | Socket.IO |
+| Authentication | JSON Web Tokens (JWT) |
+| Code Execution | Docker |
+| API Communication | REST APIs |
+| Version Control | Git, GitHub |
